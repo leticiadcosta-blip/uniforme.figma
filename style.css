@@ -1,0 +1,156 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body{
+    background: black;
+    display: flex;
+    justify-content: center;
+    gap: 250px;
+    padding-top: 5px;
+}
+
+
+
+.login{
+    width: 430px;
+    height: 820px;
+    background: white;
+    padding-top: 100px;
+    padding: 65px;
+}
+
+.foto{
+    width: 120px;
+    height: 120px;
+    background: #bdbdbd;
+    border-radius: 50%;
+    margin-left: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.foto i{
+    font-size: 60px;
+    color: white;
+}
+
+.login label{
+    display: block;
+    margin-top: 80px;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.login input{
+    width: 260px;
+    height: 38px;
+    border: none;
+    background: #c98989;
+}
+
+.senha{
+    margin-top: 8px;
+    margin-left: 145px;
+    font-size: 14px;
+}
+
+button{
+    margin-top: 12px;
+    margin-left: 210px;
+    width: 72px;
+    height: 22px;
+    border: none;
+    background: #d7a5a5;
+}
+
+.cadastro{
+    margin-top: 170px;
+    margin-left: 105px;
+}
+
+.loja{
+    width: 440px;
+    height: 820px;
+    background: #efefef;
+    padding: 18px;
+}
+
+.topo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    font-size: 15px;
+}
+
+.localizacao{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.produtos{
+    margin-top: 30px;
+
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px 20px;
+}
+
+.produto{
+    text-align: center;
+}
+
+.produto i{
+    font-size: 42px;
+    margin-bottom: 8px;
+}
+
+.produto p{
+    font-size: 14px;
+}
+
+.linha{
+    border-bottom: 3px solid #5f8fff;
+    padding-bottom: 5px;
+}
+
+
+.baixo{
+    margin-top: 170px;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.msg,
+.vender{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.msg i,
+.vender i{
+    border: 1px solid black;
+    border-radius: 50%;
+    padding: 8px;
+}
+
+.carrinho{
+    margin-top: 15px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.carrinho i{
+    font-size: 28px;
+}
+

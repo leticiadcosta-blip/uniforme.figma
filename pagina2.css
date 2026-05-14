@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #efefef;
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 400px;
+    margin: auto;
+}
+
+
+
+
+.topo{
+    padding: 10px;
+}
+
+.navegador{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.localizacao{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 18px;
+}
+
+
+
+.produtos{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 20px;
+    text-align: center;
+}
+
+.item img{
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.item p{
+    margin-top: 8px;
+    font-size: 18px;
+}
+
+
+
+.ativo{
+    border-bottom: 3px solid #4d7cff;
+    padding-bottom: 5px;
+}
+
+
+.menu{
+    margin-top: 90px;
+    padding: 15px;
+}
+
+.linha{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.icone-texto{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+}
+
+.carrinho{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+}
+
+.mao{
+    margin-top: 30px;
+    font-size: 35px;
+    color: darkblue;
+}
